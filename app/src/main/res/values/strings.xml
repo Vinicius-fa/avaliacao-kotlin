@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Cronoanálise Industrial</string>
+
+    <string name="title_production">Monitoramento de Linha Viva</string>
+    <string name="hint_line">Identificação da Linha</string>
+    <string name="hint_operator">Identificação do Operador</string>
+    <string name="label_counter">Peças Aprovadas</string>
+    <string name="counter_default">0</string>
+    <string name="btn_start">Iniciar Produção</string>
+    <string name="btn_register">Registrar Peça</string>
+    <string name="btn_finish">Finalizar Produção</string>
+    <string name="error_empty_fields">Informe a linha e o operador antes de iniciar</string>
+
+    <string name="title_report">Relatório Estatístico OEE</string>
+    <string name="label_line_report">Linha</string>
+    <string name="label_operator_report">Operador</string>
+    <string name="label_pieces_report">Peças Produzidas</string>
+    <string name="label_total_time_report">Tempo Total</string>
+    <string name="label_takt_time_report">Tempo Médio (Takt Time)</string>
+    <string name="btn_back">Nova Produção</string>
+</resources>
